@@ -1,8 +1,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from xero import router as xero_router
 
 app = FastAPI(title="RAG Backend")
+
 
 app.add_middleware(
     CORSMiddleware,
