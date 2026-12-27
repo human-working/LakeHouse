@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from hubspot import router as hubspot_router
+from xero import router as xero_router
 
 app = FastAPI(title="RAG Backend")
 
@@ -12,6 +13,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.include_router(hubspot_router)
+app.include_router(xero_router)
 
 class ChatRequest(BaseModel):
     question: str

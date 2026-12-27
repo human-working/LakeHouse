@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Data pulled from HubSpot and Xero (can contain personal details)
+app/data/hubspot_live/
+app/data/xero_live/
+
+# Windows and editor files
+Thumbs.db
+desktop.ini
+.vscode/
