@@ -1,0 +1,22 @@
+name: HubSpot sync
+on:
+  schedule:
+    - cron: "0 14 * * *"    # 14:00 UTC every day
+  workflow_dispatch:         # adds a "Run" button
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install httpx fastapi databricks-sdk
+      - run: python hubspot_sync.py
+        working-directory: app/rag-backend
+        env:
+          HUBSPOT_TOKEN: ${{ secrets.HUBSPOT_TOKEN }}
+          DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}

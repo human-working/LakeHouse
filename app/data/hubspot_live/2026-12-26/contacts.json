@@ -1,0 +1,544 @@
+{
+  "contacts": [
+    {
+      "id": "386831992271",
+      "properties": {
+        "company": "HubSpot",
+        "createdate": "2026-12-22T01:23:54.140Z",
+        "email": "emailmaria@hubspot.com",
+        "firstname": "Maria",
+        "hs_object_id": "386831992271",
+        "lastmodifieddate": "2026-12-22T09:49:37.547Z",
+        "lastname": "Johnson (Sample Contact)"
+      },
+      "createdAt": "2026-12-22T01:23:54.140Z",
+      "updatedAt": "2026-12-22T09:49:37.547Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386831992271",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317100667359",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317100667359",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386832204238",
+      "properties": {
+        "company": "HubSpot",
+        "createdate": "2026-12-22T01:23:54.671Z",
+        "email": "bh@hubspot.com",
+        "firstname": "Brian",
+        "hs_object_id": "386832204238",
+        "lastmodifieddate": "2026-12-25T01:25:56.292Z",
+        "lastname": "Halligan (Sample Contact)"
+      },
+      "createdAt": "2026-12-22T01:23:54.671Z",
+      "updatedAt": "2026-12-25T01:25:56.292Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386832204238",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317100667359",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317100667359",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386869034450",
+      "properties": {
+        "company": "Hamilton Smith Limited",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "hannah.walker@hamiltonsmith.co.nz",
+        "firstname": "Hannah",
+        "hs_object_id": "386869034450",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "Walker"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386869034450",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316693845464",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316693845464",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386869034451",
+      "properties": {
+        "company": "Kowhai Architects",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "olivia.wilson@kowhaiarchitects.co.nz",
+        "firstname": "Olivia",
+        "hs_object_id": "386869034451",
+        "lastmodifieddate": "2026-12-26T05:16:19.467Z",
+        "lastname": "Wilson"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:16:19.467Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386869034451",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316600330706",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316600330706",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966403576",
+      "properties": {
+        "company": "Marine Systems Ltd",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "ethan.adams@marinesystems.co.nz",
+        "firstname": "Ethan",
+        "hs_object_id": "386966403576",
+        "lastmodifieddate": "2026-12-26T05:17:06.060Z",
+        "lastname": "Adams"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:06.060Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966403576",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316600330707",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316600330707",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966783478",
+      "properties": {
+        "company": "Harbour View Dental",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "mei.king@harbourviewdental.co.nz",
+        "firstname": "Mei",
+        "hs_object_id": "386966783478",
+        "lastmodifieddate": "2026-12-26T05:16:11.851Z",
+        "lastname": "King"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:16:11.851Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966783478",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316693845461",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316693845461",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966783479",
+      "properties": {
+        "company": "Northside Fitness",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "chloe.singh@northsidefitness.co.nz",
+        "firstname": "Chloe",
+        "hs_object_id": "386966783479",
+        "lastmodifieddate": "2026-12-26T05:16:11.750Z",
+        "lastname": "Singh"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:16:11.750Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966783479",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317134888403",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317134888403",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966867394",
+      "properties": {
+        "company": "Basket Case",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "priya.wilson@basketcase.co.nz",
+        "firstname": "Priya",
+        "hs_object_id": "386966867394",
+        "lastmodifieddate": "2026-12-26T05:17:06.060Z",
+        "lastname": "Wilson"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:06.060Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966867394",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316693845462",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316693845462",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966867395",
+      "properties": {
+        "company": "Bayside Club",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "mateo.king@baysideclub.co.nz",
+        "firstname": "Mateo",
+        "hs_object_id": "386966867395",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "King"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966867395",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317101105640",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317101105640",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966894028",
+      "properties": {
+        "company": "DIISR - Small Business Services",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "grace.wright@diisrsmallbusinessservices.co.nz",
+        "firstname": "Grace",
+        "hs_object_id": "386966894028",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "Wright"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966894028",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316685057479",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316685057479",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966894029",
+      "properties": {
+        "company": "Ridgeway University",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "mei.wilson@ridgewayuniversity.co.nz",
+        "firstname": "Mei",
+        "hs_object_id": "386966894029",
+        "lastmodifieddate": "2026-12-26T05:17:06.060Z",
+        "lastname": "Wilson"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:06.060Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966894029",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316604018167",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316604018167",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966949326",
+      "properties": {
+        "company": "Young Bros Transport",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "leo.scott@youngbrostransport.co.nz",
+        "firstname": "Leo",
+        "hs_object_id": "386966949326",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "Scott"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966949326",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317075147232",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317075147232",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386966949327",
+      "properties": {
+        "company": "Summit Logistics",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "kai.shah@summitlogistics.co.nz",
+        "firstname": "Kai",
+        "hs_object_id": "386966949327",
+        "lastmodifieddate": "2026-12-26T05:16:19.294Z",
+        "lastname": "Shah"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:16:19.294Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386966949327",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317108128222",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317108128222",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386973453784",
+      "properties": {
+        "company": "Port and Philip Freight",
+        "createdate": "2026-12-23T09:26:37.256Z",
+        "email": "priya.taylor@portphilipfreight.co.nz",
+        "firstname": "Priya",
+        "hs_object_id": "386973453784",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "Taylor"
+      },
+      "createdAt": "2026-12-23T09:26:37.256Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386973453784",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317351122394",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317351122394",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386973552071",
+      "properties": {
+        "company": "Petrie McLoud Watson & Associates",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "tama.scott@petriemcloudwatsonassociates.co.nz",
+        "firstname": "Tama",
+        "hs_object_id": "386973552071",
+        "lastmodifieddate": "2026-12-26T05:17:06.325Z",
+        "lastname": "Scott"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:17:06.325Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386973552071",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316683263447",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316683263447",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386973552072",
+      "properties": {
+        "company": "CITY AGENCY",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "isla.shah@cityagency.co.nz",
+        "firstname": "Isla",
+        "hs_object_id": "386973552072",
+        "lastmodifieddate": "2026-12-26T05:17:06.326Z",
+        "lastname": "Shah"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:17:06.326Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386973552072",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316693845463",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316693845463",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386973552073",
+      "properties": {
+        "company": "City Limousines Inc.",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "tama.green@citylimousines.co.nz",
+        "firstname": "Tama",
+        "hs_object_id": "386973552073",
+        "lastmodifieddate": "2026-12-26T05:17:05.899Z",
+        "lastname": "Green"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:17:05.899Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386973552073",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "316600330708",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "316600330708",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "386973552074",
+      "properties": {
+        "company": "Rex Media Group",
+        "createdate": "2026-12-23T09:26:37.279Z",
+        "email": "chloe.green@rexmedia.co.nz",
+        "firstname": "Chloe",
+        "hs_object_id": "386973552074",
+        "lastmodifieddate": "2026-12-26T05:17:06.060Z",
+        "lastname": "Green"
+      },
+      "createdAt": "2026-12-23T09:26:37.279Z",
+      "updatedAt": "2026-12-26T05:17:06.060Z",
+      "archived": false,
+      "url": "https://app-ap1.hubspot.com/contacts/444034694/record/0-1/386973552074",
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "317347608052",
+              "type": "contact_to_company"
+            },
+            {
+              "id": "317347608052",
+              "type": "contact_to_company_unlabeled"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

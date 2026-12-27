@@ -1,0 +1,16 @@
+contract_id,hubspot_deal,hubspot_amount,contract_value,expected_finding
+NDS-2026-101,Hamilton Smith Limited - renewal 2026,25000,25000,"Amended by NDS-2026-108, so HubSpot is out of date"
+NDS-2026-102,City Limousines Inc. - renewal 2026,9900,9900,Matches
+NDS-2026-103,,,,"NDA, no fees"
+NDS-2026-104,Petrie McLoud Watson - new project 2026,25000,25000,Matches
+NDS-2026-105,Rex Media Group - support contract 2026,12000,14400,"Contract is NZD 2,400 higher than HubSpot"
+NDS-2026-106,Port and Philip Freight - expansion 2026,25000,22500,"Contract is NZD 2,500 lower than HubSpot"
+NDS-2026-107,,,,"Supplements NDS-2026-102, no fees"
+NDS-2026-108,Hamilton Smith Limited - renewal 2026,25000,37500,"Amendment: contract value is now NZD 37,500"
+NDS-2026-109,Marine Systems Ltd - support contract 2026,4800,4800,Matches
+NDS-2026-110,Ridgeway University - expansion 2026,9900,9900,Deal is won but the contract is an unsigned draft
+,Basket Case - new project 2026,2500,,Deal is won but there is no contract
+,Bayside Club - renewal 2026,9900,,Deal is won but there is no contract
+,CITY AGENCY - support contract 2025,2500,,Deal is won but there is no contract
+,DIISR - new project 2026,12000,,Deal is won but there is no contract
+,Young Bros Transport - new project 2026,2500,,Deal is won but there is no contract
