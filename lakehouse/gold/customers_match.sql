@@ -7,3 +7,17 @@ SELECT * FROM VALUES
   ('Hamilton Smith Limited',  'Hamilton Smith Pty'),
   ('Port and Philip Freight', 'Port Phillip Freight')
 AS t(hubspot_name, xero_name);
+
+-- General regex that matches names 
+-- TO DO: develop regex that cleans data across tables?
+
+CREATE OR REPLACE FUNCTION demo.silver.clean_name(name STRING)
+RETURNS STRING
+RETURN regexp_replace(
+  trim(regexp_replace(lower(name), '[^a-z0-9]+', ' ')),
+  '( (limited|ltd|pty|inc|llc))+$', ''
+);
+
+LEFT JOIN demo.silver.customer_match m ON m.hubspot_name = d.customer
+LEFT JOIN demo.silver.invoices i
+  ON demo.silver.clean_name(i.customer) = demo.silver.clean_name(coalesce(m.xero_name, d.customer))
