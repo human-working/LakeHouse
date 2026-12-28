@@ -72,7 +72,9 @@ contract_totals AS (
     WHERE is_signed = true AND end_date >= current_date()
     GROUP BY customer
 )
+SELECT d.customer, d.won_value_nzd, i.amount_paid, i.amount_due
 FROM deal_totals d
 LEFT JOIN demo.silver.customer_match m ON m.hubspot_name = d.customer
 LEFT JOIN invoice_totals i
   ON i.customer_key = demo.silver.clean_name(coalesce(m.xero_name, d.customer))
+LEFT JOIN contract_totals c ON c.customer = d.customer;
