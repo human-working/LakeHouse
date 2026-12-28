@@ -1,0 +1,26 @@
+CREATE OR REPLACE VIEW demo.gold.invoice_metrics
+WITH METRICS
+LANGUAGE YAML
+AS $$
+version: 1.1
+source: demo.silver.invoices
+filter: status IN ('PAID', 'AUTHORISED')
+
+dimensions:
+  - name: customer
+    expr: customer
+  - name: status
+    expr: status
+  - name: due_month
+    expr: "DATE_TRUNC('MONTH', due_date)"
+
+measures:
+  - name: invoice_count
+    expr: COUNT(1)
+  - name: total_paid_aud
+    expr: SUM(amount_paid)
+  - name: total_owed_aud
+    expr: SUM(amount_due)
+  - name: overdue_aud
+    expr: SUM(amount_due) FILTER (WHERE due_date < current_date())
+$$;

@@ -47,7 +47,7 @@ FROM demo.silver.deals d
 LEFT JOIN demo.silver.customer_match m ON m.hubspot_name = d.customer
 LEFT JOIN demo.silver.invoices i
   ON demo.silver.clean_name(i.customer) = demo.silver.clean_name(coalesce(m.xero_name, d.customer))
-WHERE d.deal_stage = 'closedwon' AND i.invoice_number IS NULL
+WHERE d.deal_stage = 'closedwon' AND i.invoice_number IS NULL;
 
 -- Customer Summary Table 
 
@@ -59,7 +59,10 @@ WITH deal_totals AS (
   GROUP BY customer
 ),
 invoice_totals AS (
-    SELECT demo.silver.clean_name(i.customer) AS customer_key, SUM (i.amount_paid) AS total_paid_aud, SUM(i.amount_due) AS total_owed_aud
+    SELECT demo.silver.clean_name(i.customer) AS customer_key, SUM (i.amount_paid) AS total_paid_aud, 
+    SUM(i.amount_due) AS total_owed_aud, 
+    SUM(CASE WHEN ? THEN i.amount_due ELSE 0 END) AS overdue_aud,
+    MIN(CASE WHEN ? AND ? THEN i.due_date END) AS next_due_date
     FROM demo.silver.invoices i 
     WHERE i.status = "PAID" OR i.status = "AUTHORISED"
     GROUP BY customer_key
@@ -72,7 +75,8 @@ contract_totals AS (
     WHERE is_signed = true AND end_date >= current_date()
     GROUP BY customer
 )
-SELECT d.customer, d.won_value_nzd, i.amount_paid, i.amount_due
+SELECT d.customer, d.won_value_nzd, i.total_paid_aud, i.overdue_aud, i.next_due_date,
+i.total_owed_aud, c.contract_types, c.next_contract_end
 FROM deal_totals d
 LEFT JOIN demo.silver.customer_match m ON m.hubspot_name = d.customer
 LEFT JOIN invoice_totals i
