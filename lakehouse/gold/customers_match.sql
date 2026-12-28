@@ -18,6 +18,3 @@ RETURN regexp_replace(
   '( (limited|ltd|pty|inc|llc))+$', ''
 );
 
-LEFT JOIN demo.silver.customer_match m ON m.hubspot_name = d.customer
-LEFT JOIN demo.silver.invoices i
-  ON demo.silver.clean_name(i.customer) = demo.silver.clean_name(coalesce(m.xero_name, d.customer))
